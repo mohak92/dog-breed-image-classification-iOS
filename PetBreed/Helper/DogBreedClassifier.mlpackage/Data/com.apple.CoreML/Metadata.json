@@ -1,0 +1,12 @@
+{
+  "MLModelCreatorDefinedKey" : {
+    "com.apple.coreml.model.preview.type" : "imageClassifier",
+    "com.apple.createml.training.started" : "2026-03-19T13:30:02Z",
+    "com.apple.createml.version" : "26.3.1",
+    "com.apple.createml.training.finished" : "2026-03-19T13:32:54Z",
+    "com.apple.createml.app.tag" : "175.7",
+    "com.apple.createml.model.created" : "2026-03-19T13:32:54Z",
+    "com.apple.createml.app.version" : "6.2"
+  },
+  "MLModelAuthorKey" : "Mohak Tamhane"
+}
